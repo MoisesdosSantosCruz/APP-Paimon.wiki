@@ -1,1 +1,2 @@
-Welcome to the APP-Paimon wiki!
+Hello everybody!
+Welcome to the Paimon application wiki <3
