@@ -7,9 +7,9 @@
 
   * Como representante da estética do nosso aplicativo, selecionamos a Paimon, uma personagem do jogo Genshin Impact que é conhecida como uma guia turística, para trazer a apresentação das informações históricas que mostraremos no nosso aplicativo.
 
+![image (2)](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/e8c85077-554b-4ba5-9971-b99f16d28b46)
 
-***
-![image (1)](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/666a402e-6987-418d-8438-19b0b9aa615b)
+
 
 
 
