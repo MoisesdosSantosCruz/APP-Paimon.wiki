@@ -19,5 +19,5 @@ Hello everybody!
 ***
  `` WIDGETS USADOS PARA O APP:``
 * Buttons: botões simples que irão mudar nossas telas de uma para a outra, de forma estática.
-* TextBox: caixinhas de texto vazias para seguir o esquema de nosso protótipo, e criar uma barrinha colorida como um header e footer.
-* Imagens: as imagens anexadas não só da Paimon, mas como também dos transportes em si.
+* TextBox/TextFields: caixinhas de texto vazias para seguir o esquema de compartilhar as informações amostra do nosso protótipo, e criar uma barrinha colorida como um header e footer.
+* Image/Imagebutton: as imagens anexadas não só da Paimon, mas como também dos transportes em si.
