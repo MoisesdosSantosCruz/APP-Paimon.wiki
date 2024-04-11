@@ -3,35 +3,40 @@
 
 `TELA 1/ÍNICIO DO APP:`
 
-![home](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/f36835e5-f615-499f-aa54-226ef1601b87)
+![tela inicio](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/61825549-e05f-4d67-8ca0-8e6e952d0e9a)
+
 
 - Nessa primeira tela temos pngs da Paimon e o tema do nosso aplicativo.
 
 `TELA 2/HOME DO APP`
 
-![home](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/0058b53a-78e3-4382-8598-9a675fbb2cae)
+![tela home](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/bd32914a-5585-443c-9272-ffce365fb3cc)
+
 
 - Aqui temos os três botões que levarão as três diferentes telas do nosso aplicativo, que compartilharão diferentes informações ao usuário sobre os transportes voltados a pessoas.
 
 
 `TELA 3/LINHA DO TEMPO`
 
-![linha tp](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/760cf759-f97a-4a7a-846a-d4f19d35b84d)
+![tela tp](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/93f76007-15c6-4ba4-97c6-f59c2e4affc4)
 
-- Nesta tela temos um resumo geral das principais fundadoras das linhas de transporte do nosso país como um todo, mas as informações dadas nas outras telas serão exclusivas de São Paulo, incluindo exemplos criados pela CPTM.
+
+- Nesta tela temos um resumo geral das principais fundadoras das linhas de transporte do nosso país como um todo, mas as informações dadas nas outras telas serão exclusivas de São Paulo, incluindo exemplos os criados pela CPTM.
 
 `TELA 4/TRENS`
 
-![trens](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/79ac2ca2-618b-4875-8e72-ade73654af03)
+![tela trens](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/ef0b9858-3580-4a65-aef1-6e7856b092f2)
+
 
 - Na tela de trens teremos 3 imagens e informações sobre a linha por onde circulava/circula, e seu ano de uso.
 
 
 `TELA 5/ÔNIBUS`
 
-![onibus](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/bfde9db7-5ee9-460e-b634-ebcd7d29ddd7)
+![tela onibus](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/16a66eec-373a-4949-842a-65011a4a6ca0)
 
-- Esta tela seguirá o mesmo esquema da anterior, tendo seu ano de uso, tipo e número de série.
+
+- Esta tela seguirá o mesmo esquema da anterior, tendo o seu ano de uso, tipo/marca, número de série e estações ou lugares para onde iam.
 
 ***
 ### `INFOS GERAIS`
