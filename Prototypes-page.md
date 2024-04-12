@@ -3,7 +3,7 @@
 
 `TELA 1/ÍNICIO DO APP:`
 
-![tela inicio](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/61825549-e05f-4d67-8ca0-8e6e952d0e9a)
+<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/61825549-e05f-4d67-8ca0-8e6e952d0e9a" width: "350px" height:"500px">
 
 
 - Nessa primeira tela temos pngs da Paimon e o tema do nosso aplicativo.
