@@ -3,14 +3,14 @@
 
 `TELA 1/ÍNICIO DO APP:`
 
-<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/61825549-e05f-4d67-8ca0-8e6e952d0e9a" width: "350px" height:"500px">
+<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20inicio.jpg" width= "350" height="600">
 
 
 - Nessa primeira tela temos pngs da Paimon e o tema do nosso aplicativo.
 
 `TELA 2/HOME DO APP`
 
-![tela home](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/bd32914a-5585-443c-9272-ffce365fb3cc)
+<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20home.jpg" width="350" height="600">
 
 
 - Aqui temos os três botões que levarão as três diferentes telas do nosso aplicativo, que compartilharão diferentes informações ao usuário sobre os transportes voltados a pessoas.
@@ -18,14 +18,14 @@
 
 `TELA 3/LINHA DO TEMPO`
 
-![tela tp](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/93f76007-15c6-4ba4-97c6-f59c2e4affc4)
+<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20tp.jpg" width="350" height="600">
 
 
 - Nesta tela temos um resumo geral das principais fundadoras das linhas de transporte do nosso país como um todo, mas as informações dadas nas outras telas serão exclusivas de São Paulo, incluindo exemplos os criados pela CPTM.
 
 `TELA 4/TRENS`
 
-![tela trens](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/ef0b9858-3580-4a65-aef1-6e7856b092f2)
+<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20trens.jpg" widht="350" height="600">
 
 
 - Na tela de trens teremos 3 imagens e informações sobre a linha por onde circulava/circula, e seu ano de uso.
@@ -33,7 +33,7 @@
 
 `TELA 5/ÔNIBUS`
 
-![tela onibus](https://github.com/MoisesdosSantosCruz/APP-Paimon/assets/128054719/16a66eec-373a-4949-842a-65011a4a6ca0)
+<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20onibus.jpg" widht="350" heigh="600">
 
 
 - Esta tela seguirá o mesmo esquema da anterior, tendo o seu ano de uso, tipo/marca, número de série e estações ou lugares para onde iam.
