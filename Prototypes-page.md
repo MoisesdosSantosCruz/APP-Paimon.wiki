@@ -13,7 +13,8 @@
 <img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20home.jpg" width="350" height="600">
 
 
-- Aqui temos os três botões que levarão as três diferentes telas do nosso aplicativo, que compartilharão diferentes informações ao usuário sobre os transportes voltados a pessoas.
+- Aqui temos os três botões que levarão as três diferentes telas do nosso aplicativo, 
+que compartilharão diferentes informações ao usuário sobre os transportes voltados a pessoas.
 
 
 `TELA 3/LINHA DO TEMPO`
@@ -21,7 +22,9 @@
 <img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20tp.jpg" width="350" height="600">
 
 
-- Nesta tela temos um resumo geral das principais fundadoras das linhas de transporte do nosso país como um todo, mas as informações dadas nas outras telas serão exclusivas de São Paulo, incluindo exemplos os criados pela CPTM.
+- Nesta tela temos um resumo geral das principais fundadoras das linhas de transporte do 
+nosso país como um todo, mas as informações dadas nas outras telas serão exclusivas de São Paulo,
+ incluindo exemplos os criados pela CPTM.
 
 `TELA 4/TRENS`
 
@@ -33,7 +36,7 @@
 
 `TELA 5/ÔNIBUS`
 
-<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20onibus.jpg" widht="350" heigh="600">
+<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20onibus.jpg" widht="350" height="600">
 
 
 - Esta tela seguirá o mesmo esquema da anterior, tendo o seu ano de uso, tipo/marca, número de série e estações ou lugares para onde iam.
