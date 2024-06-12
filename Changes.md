@@ -9,6 +9,6 @@
 <img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/pag%20inicial.jpg" width= "350" height="600">
 
 
-- Segunda tela: alteramos a exibição das fotos adicionando todas na mesma página.
+- Segunda tela: alteramos a exibição das fotos adicionando todas na mesma página (as outras imagens estão visíveis no vídeo do readme).
 
 <img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20fotos.jpg" width= "350" height="600">
